@@ -23,3 +23,6 @@ docker compose exec backend python manage.py loaddata /app/api/fixtures/init_dat
 ```
 docker compose exec backend python manage.py createsuperuser
 ```
+
+## Swagger
+По адресу http://localhost:9000/docs/ доступна спецификация API.
